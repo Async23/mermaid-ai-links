@@ -26,7 +26,7 @@ Works with any Markdown file at any absolute path in **Typora**, **VS Code**, an
 
 ## How It Works
 
-`mermaid-ai-links` inserts and maintains **exactly one** standard loopback HTTP link directly above each Mermaid fenced code block:
+`mermaid-ai-links` inserts and maintains **exactly one** standard loopback HTTP link (default label: `↗ 在 Mermaid.ai 打开`, *"Open in Mermaid.ai"*) directly above each Mermaid fenced code block:
 
 ````md
 [↗ 在 Mermaid.ai 打开](http://127.0.0.1:38473/v1/open/...)
@@ -214,7 +214,7 @@ mermaid-ai-links doctor
 
 With the bridge `RUNNING`, open your synced `.md` file in any editor:
 
-1. **Typora**: Click `[↗ 在 Mermaid.ai 打开]` directly.
+1. **Typora**: Click the managed `[↗ 在 Mermaid.ai 打开]` (*Open in Mermaid.ai*) link directly.
 2. **VS Code**: Click in Markdown Preview, or Cmd-click in the source editor.
 3. **Obsidian**: Click in Reading view, or open external links per your Obsidian mode in Live Preview / Source view.
 
