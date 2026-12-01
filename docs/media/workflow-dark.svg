@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620">
+<title>mermaid-ai-links — Sync local Markdown Mermaid blocks and open live in Mermaid Chart</title>
+<desc>Synthetic split-view workflow showing a local Markdown Mermaid block synced with a signed loopback link and opened in Mermaid Chart via single-target Chrome CDP.</desc>
+<defs>
+<marker id="arr-muted" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#64748b"/></marker>
+<marker id="arr-accent" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#7da2ff"/></marker>
+<marker id="arr-emerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#34d399"/></marker>
+<marker id="arr-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#a78bfa"/></marker>
+<marker id="arr-rose" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#f472b6"/></marker>
+<marker id="arr-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#fbbf24"/></marker>
+<pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.15" fill="#263042"/></pattern>
+</defs>
+<rect width="1280" height="620" rx="14" fill="#0d1117"/>
+<text x="32" y="38" fill="#f1f5f9" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="18" font-weight="700">mermaid-ai-links</text>
+<text x="196" y="38" fill="#8b98ae" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13.5" font-weight="500">One stable loopback link per Markdown Mermaid block · zero editor plugins</text>
+<rect x="968" y="19" width="136" height="26" rx="13.0" fill="#1b2742" stroke="#38528e" stroke-width="1"/>
+<circle cx="980" cy="32.0" r="3.5" fill="#7da2ff"/>
+<text x="989" y="35.9" fill="#a6c0ff" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="600" text-anchor="start">127.0.0.1:38473</text>
+<rect x="1114" y="19" width="134" height="26" rx="13.0" fill="#112b26" stroke="#1f5f50" stroke-width="1"/>
+<circle cx="1126" cy="32.0" r="3.5" fill="#34d399"/>
+<text x="1135" y="35.9" fill="#6ee7b7" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="600" text-anchor="start">CDP :9222 Ready</text>
+<rect x="28" y="62" width="560" height="528" rx="12" fill="#161b24" stroke="#2d3748" stroke-width="1.2"/>
+<path d="M 28 74 Q 28 62 40 62 L 576 62 Q 588 62 588 74 L 588 100 L 28 100 Z" fill="#1c222e"/>
+<line x1="28" y1="100" x2="588" y2="100" stroke="#2d3748" stroke-width="1"/>
+<circle cx="46" cy="81" r="4.5" fill="#5e4348"/><circle cx="61" cy="81" r="4.5" fill="#5e533c"/><circle cx="76" cy="81" r="4.5" fill="#3d5947"/>
+<text x="94" y="85" fill="#f1f5f9" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="700">docs/order-flow.md</text>
+<rect x="392" y="70" width="184" height="22" rx="11.0" fill="#161b24" stroke="#2d3748" stroke-width="1"/>
+<text x="484.0" y="84.7" fill="#8b98ae" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">Typora · VS Code · Obsidian</text>
+<rect x="42" y="110" width="532" height="294" rx="8" fill="#11161f" stroke="#2d3748" stroke-width="1"/>
+<rect x="43" y="165" width="530" height="32" fill="#132e25"/>
+<rect x="43" y="165" width="3.5" height="32" fill="#34d399"/>
+<text x="70" y="134" fill="#8b98ae" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" text-anchor="end">1</text>
+<text x="82" y="134" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="12" xml:space="preserve"><tspan fill="#f1f5f9" font-weight="700"># Order Pipeline</tspan></text>
+<text x="70" y="159" fill="#8b98ae" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" text-anchor="end">2</text>
+<text x="70" y="186" fill="#8b98ae" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" text-anchor="end">3</text>
+<text x="82" y="186" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.2" xml:space="preserve"><tspan fill="#93b4ff" font-weight="700">[↗ 在 Mermaid.ai 打开]</tspan><tspan fill="#8b98ae" font-weight="400">(http://127.0.0.1:38473/v1/open/...)</tspan></text>
+<text x="70" y="216" fill="#8b98ae" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" text-anchor="end">4</text>
+<text x="82" y="216" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="12" xml:space="preserve"><tspan fill="#8b98ae" font-weight="400">```</tspan><tspan fill="#c084fc" font-weight="700">mermaid</tspan></text>
+<text x="70" y="240" fill="#8b98ae" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" text-anchor="end">5</text>
+<text x="82" y="240" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="12" xml:space="preserve"><tspan fill="#c084fc" font-weight="700">flowchart</tspan><tspan fill="#7da2ff" font-weight="600"> LR</tspan></text>
+<text x="70" y="264" fill="#8b98ae" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" text-anchor="end">6</text>
+<text x="82" y="264" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="12" xml:space="preserve"><tspan fill="#7da2ff" font-weight="600">  Cart</tspan><tspan fill="#5eead4" font-weight="400">[Checkout]</tspan><tspan fill="#f472b6" font-weight="600"> --&gt; </tspan><tspan fill="#7da2ff" font-weight="600">Pay</tspan><tspan fill="#5eead4" font-weight="400">{Payment}</tspan></text>
+<text x="70" y="288" fill="#8b98ae" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" text-anchor="end">7</text>
+<text x="82" y="288" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="12" xml:space="preserve"><tspan fill="#7da2ff" font-weight="600">  Pay</tspan><tspan fill="#f472b6" font-weight="600"> --&gt;|OK| </tspan><tspan fill="#7da2ff" font-weight="600">Stock</tspan><tspan fill="#5eead4" font-weight="400">[Reserve Stock]</tspan></text>
+<text x="70" y="312" fill="#8b98ae" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" text-anchor="end">8</text>
+<text x="82" y="312" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="12" xml:space="preserve"><tspan fill="#7da2ff" font-weight="600">  Pay</tspan><tspan fill="#f472b6" font-weight="600"> --&gt;|Retry| </tspan><tspan fill="#7da2ff" font-weight="600">Cart</tspan></text>
+<text x="70" y="336" fill="#8b98ae" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" text-anchor="end">9</text>
+<text x="82" y="336" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="12" xml:space="preserve"><tspan fill="#7da2ff" font-weight="600">  Stock</tspan><tspan fill="#f472b6" font-weight="600"> --&gt; </tspan><tspan fill="#7da2ff" font-weight="600">Notify</tspan><tspan fill="#5eead4" font-weight="400">[Send Receipt]</tspan></text>
+<text x="70" y="360" fill="#8b98ae" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" text-anchor="end">10</text>
+<text x="82" y="360" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="12" xml:space="preserve"><tspan fill="#8b98ae" font-weight="400">```</tspan></text>
+<rect x="56" y="370" width="210" height="22" rx="11.0" fill="#112b26" stroke="#1f5f50" stroke-width="1"/>
+<text x="161.0" y="384.6" fill="#6ee7b7" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.2" font-weight="600" text-anchor="middle">HMAC-SHA256 · stable block_id</text>
+<rect x="276" y="370" width="214" height="22" rx="11.0" fill="#222a38" stroke="#2d3748" stroke-width="1"/>
+<text x="383.0" y="384.7" fill="#cbd5e1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">No source snapshot stored in URL</text>
+<rect x="42" y="416" width="532" height="160" rx="8" fill="#0b0e14" stroke="#2d3748" stroke-width="1"/>
+<path d="M 42 424 Q 42 416 50 416 L 566 416 Q 574 416 574 424 L 574 444 L 42 444 Z" fill="#141923"/>
+<text x="56" y="434" fill="#7d8aa0" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11" font-weight="600">Terminal · CLI &amp; MCP Shared Core</text>
+<text x="56" y="468" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" xml:space="preserve"><tspan fill="#4ade80">$</tspan><tspan fill="#e6edf7"> mermaid-ai-links sync docs/order-flow.md</tspan></text>
+<text x="56" y="490" fill="#4ade80" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5">docs/order-flow.md: 1 block(s), updated 1 link(s)</text>
+<text x="56" y="518" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.5" xml:space="preserve"><tspan fill="#4ade80">$</tspan><tspan fill="#e6edf7"> mermaid-ai-links doctor</tspan></text>
+<text x="56" y="540" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="11.2" xml:space="preserve"><tspan fill="#4ade80">[OK]</tspan><tspan fill="#e6edf7"> config  </tspan><tspan fill="#4ade80">[OK]</tspan><tspan fill="#e6edf7"> secret(0600)  </tspan><tspan fill="#4ade80">[OK]</tspan><tspan fill="#e6edf7"> bridge  </tspan><tspan fill="#4ade80">[OK]</tspan><tspan fill="#e6edf7"> cdp:9222</tspan></text>
+<text x="56" y="561" fill="#7d8aa0" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.8">MCP stdio: doctor · list_diagrams · sync_document · open_diagram</text>
+<line x1="590" y1="210" x2="684" y2="210" stroke="#7da2ff" stroke-width="2.4" marker-end="url(#arr-accent)"/>
+<rect x="598" y="174" width="84" height="24" rx="12.0" fill="#1b2742" stroke="#38528e" stroke-width="1"/>
+<text x="640.0" y="189.8" fill="#a6c0ff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.8" font-weight="700" text-anchor="middle">Click / MCP</text>
+<text x="640" y="229" fill="#8b98ae" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">Signed HTTP</text>
+<text x="640" y="244" fill="#8b98ae" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">+ Target CDP</text>
+<rect x="598" y="286" width="84" height="68" rx="10" fill="#161b24" stroke="#38528e" stroke-width="1.4"/>
+<text x="640" y="311" fill="#a6c0ff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">Local</text>
+<text x="640" y="326" fill="#a6c0ff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">Bridge</text>
+<text x="640" y="343" fill="#8b98ae" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="9.5" text-anchor="middle">:38473</text>
+<line x1="686" y1="448" x2="594" y2="448" stroke="#34d399" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#arr-emerald)"/>
+<rect x="598" y="412" width="84" height="24" rx="12.0" fill="#112b26" stroke="#1f5f50" stroke-width="1"/>
+<text x="640.0" y="427.7" fill="#6ee7b7" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">Write-back</text>
+<text x="640" y="467" fill="#8b98ae" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.2" text-anchor="middle">1 stable link</text>
+<text x="640" y="481" fill="#8b98ae" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.2" text-anchor="middle">per block</text>
+<rect x="692" y="62" width="560" height="528" rx="12" fill="#161b24" stroke="#2d3748" stroke-width="1.2"/>
+<path d="M 692 74 Q 692 62 704 62 L 1240 62 Q 1252 62 1252 74 L 1252 106 L 692 106 Z" fill="#1c222e"/>
+<line x1="692" y1="106" x2="1252" y2="106" stroke="#2d3748" stroke-width="1"/>
+<circle cx="710" cy="84" r="4.5" fill="#5e4348"/><circle cx="725" cy="84" r="4.5" fill="#5e533c"/><circle cx="740" cy="84" r="4.5" fill="#3d5947"/>
+<rect x="754" y="71" width="484" height="26" rx="13" fill="#161b24" stroke="#2d3748" stroke-width="1"/>
+<rect x="758" y="74" width="50" height="20" rx="10.0" fill="#112b26" stroke="#1f5f50" stroke-width="1"/>
+<text x="783.0" y="87.2" fill="#6ee7b7" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="9.2" font-weight="700" text-anchor="middle">HTTPS</text>
+<text x="816" y="88" fill="#f1f5f9" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="10.4">mermaid.ai/app/projects/.../diagrams/.../edit</text>
+<rect x="1134" y="74" width="98" height="20" rx="10.0" fill="#112b26" stroke="#1f5f50" stroke-width="1"/>
+<text x="1183.0" y="87.4" fill="#6ee7b7" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="9.6" font-weight="600" text-anchor="middle">clean edit URL</text>
+<rect x="693" y="106" width="558" height="40" fill="#1b2230"/>
+<line x1="692" y1="146" x2="1252" y2="146" stroke="#2d3748" stroke-width="1"/>
+<rect x="708" y="117" width="18" height="18" rx="4" fill="#321928" stroke="#f472b6" stroke-width="1.4"/><text x="717" y="130" fill="#f472b6" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11" font-weight="800" text-anchor="middle">M</text>
+<text x="734" y="130" fill="#f1f5f9" font-family="Menlo, 'DejaVu Sans Mono', Consolas, monospace" font-size="12" font-weight="700">__inject_scratch__</text>
+<rect x="902" y="115" width="152" height="22" rx="11.0" fill="#1b2742" stroke="#38528e" stroke-width="1"/>
+<text x="978.0" y="129.7" fill="#a6c0ff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">Auto-Layout: Adaptive</text>
+<rect x="1062" y="115" width="108" height="22" rx="11.0" fill="#222a38" stroke="#2d3748" stroke-width="1"/>
+<text x="1116.0" y="129.7" fill="#cbd5e1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">Code: Collapsed</text>
+<rect x="706" y="158" width="532" height="286" rx="8" fill="#161b24" stroke="#2d3748" stroke-width="1"/>
+<rect x="707" y="159" width="530" height="284" rx="7" fill="url(#dot-grid)"/>
+<rect x="718" y="170" width="166" height="22" rx="11.0" fill="#161b24" stroke="#2d3748" stroke-width="1"/>
+<text x="801.0" y="184.7" fill="#8b98ae" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">Live Mermaid Chart Preview</text>
+<rect x="1104" y="170" width="122" height="22" rx="11.0" fill="#112b26" stroke="#1f5f50" stroke-width="1"/>
+<circle cx="1116" cy="181.0" r="3.5" fill="#34d399"/>
+<text x="1125" y="184.7" fill="#6ee7b7" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.5" font-weight="600" text-anchor="start">Preview Verified</text>
+<line x1="854" y1="281" x2="896" y2="281" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr-muted)"/>
+<line x1="992" y1="281" x2="1049" y2="281" stroke="#34d399" stroke-width="1.8" marker-end="url(#arr-emerald)"/>
+<rect x="999" y="259" width="34" height="18" rx="9.0" fill="#112b26" stroke="#1f5f50" stroke-width="1"/>
+<text x="1016.0" y="271.7" fill="#6ee7b7" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">OK</text>
+<line x1="1122.0" y1="304" x2="1122.0" y2="359" stroke="#64748b" stroke-width="1.8" marker-end="url(#arr-muted)"/>
+<path d="M 944 317 L 944 385 L 802.0 385 L 802.0 308" fill="none" stroke="#f472b6" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#arr-rose)"/>
+<rect x="848" y="375" width="50" height="20" rx="10.0" fill="#321928" stroke="#6e2f52" stroke-width="1"/>
+<text x="873.0" y="388.7" fill="#f9a8d4" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">Retry</text>
+<rect x="750" y="258" width="104" height="46" rx="8" fill="#1c2434" stroke="#7da2ff" stroke-width="1.8"/><text x="802.0" y="286" fill="#f1f5f9" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">Checkout</text>
+<polygon points="944,245 990,281 944,317 898,281" fill="#251f3f" stroke="#a78bfa" stroke-width="1.8"/><text x="944" y="286" fill="#f1f5f9" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13" font-weight="600" text-anchor="middle">Payment</text>
+<rect x="1052" y="258" width="140" height="46" rx="8" fill="#1c2434" stroke="#7da2ff" stroke-width="1.8"/><text x="1122.0" y="286" fill="#f1f5f9" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">Reserve Stock</text>
+<rect x="1052" y="362" width="140" height="46" rx="23" fill="#122c27" stroke="#34d399" stroke-width="1.8"/><text x="1122.0" y="390" fill="#6ee7b7" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="13.5" font-weight="600" text-anchor="middle">Send Receipt</text>
+<rect x="706" y="458" width="532" height="120" rx="8" fill="#1b2230" stroke="#2d3748" stroke-width="1"/>
+<text x="722" y="482" fill="#f1f5f9" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="12" font-weight="700">Single-Target CDP Execution Receipt</text>
+<text x="722" y="504" fill="#a6c0ff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11" font-weight="700">1. Target Lock</text>
+<text x="820" y="504" fill="#cbd5e1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11">Attaches only to clicked tab WS; other Chrome tabs untouched</text>
+<text x="722" y="523" fill="#a6c0ff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11" font-weight="700">2. Safe Replace</text>
+<text x="820" y="523" fill="#cbd5e1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11">Loading mask covers stale draft -&gt; Monaco -&gt; SVG verified</text>
+<text x="722" y="542" fill="#a6c0ff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11" font-weight="700">3. Clean State</text>
+<text x="820" y="542" fill="#cbd5e1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11">Strips #mermaid-ai-inject fragment via history.replaceState</text>
+<text x="722" y="561" fill="#a6c0ff" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11" font-weight="700">4. Live Disk Read</text>
+<text x="820" y="561" fill="#cbd5e1" font-family="'Helvetica Neue', Arial, 'PingFang SC', 'Hiragino Sans GB', sans-serif" font-size="11">Edit Markdown without re-syncing; next click reads latest</text>
+</svg>
