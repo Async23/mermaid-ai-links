@@ -17,6 +17,7 @@ import re
 import secrets
 import shlex
 import signal
+import socketserver
 import stat
 import subprocess
 import sys
@@ -28,12 +29,26 @@ import uuid
 from dataclasses import dataclass, field
 from enum import StrEnum
 from http import HTTPStatus
-from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from http.server import BaseHTTPRequestHandler
+from http.server import ThreadingHTTPServer as _StdThreadingHTTPServer
 from pathlib import Path
 from typing import Sequence
 from urllib.parse import urlsplit
 
 from . import automation, injector
+
+
+class LoopbackThreadingHTTPServer(_StdThreadingHTTPServer):
+    """Loopback ThreadingHTTPServer that skips reverse-DNS lookup in server_bind."""
+
+    def server_bind(self) -> None:
+        socketserver.TCPServer.server_bind(self)
+        host, port = self.server_address[:2]
+        self.server_name = str(host)
+        self.server_port = int(port)
+
+
+ThreadingHTTPServer = LoopbackThreadingHTTPServer
 
 
 DEFAULT_HOST = "127.0.0.1"
